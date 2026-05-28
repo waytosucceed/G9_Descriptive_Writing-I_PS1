@@ -1,0 +1,72 @@
+{
+  "heading": "G9NL_Descriptive Writing Part 1(MCQs)",
+  "topics": [
+    {
+      "heading": "Descriptive Writing Part 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Complete the following sentence using the most suitable word from the options below:<br><b><i>“By early evening, the streets outside the stadium were __________ with excited supporters waiting for the concert to begin.”</i></b>"],
+    "options": [
+      { "text": "canopy" },
+      { "text": "stupor" },
+      { "text": "thronged" },
+      { "text": "Have a memory like a goldfish" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the meaning of the idiom “Have a memory like an elephant”?"],
+    "options": [
+      { "text": "To become confused very easily." },
+      { "text": "To remember things for a very long time." },
+      { "text": "To forget details quickly after hearing them." },
+      { "text": "To imagine events that never happened." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Complete the following sentence using the most appropriate option:<br><b><i>“Although Noah studied the material carefully the previous night, he walked into the examination room and forgot nearly everything, proving that he seemed to __________.”</i></b>"],
+    "options": [
+      { "text": "have a memory like an elephant" },
+      { "text": "canopy" },
+      { "text": "stupor" },
+      { "text": "have a memory like a goldfish" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is the meaning of the word “stupor”?"],
+    "options": [
+      { "text": "A crowded gathering of people in one place." },
+      { "text": "A protective covering made from cloth or branches." },
+      { "text": "A state of near-unconsciousness or lack of awareness." },
+      { "text": "The ability to remember every detail perfectly." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Complete the following sentence using the most suitable option:<br><b><i>“The ancient trees spread their branches above the travellers, forming a thick green __________ that protected them from the intense afternoon sunlight.”</i></b>"],
+    "options": [
+      { "text": "stupor" },
+      { "text": "canopy" },
+      { "text": "thronged" },
+      { "text": "have a memory like an elephant" }
+    ],
+    "answer": 1
+  }
+
+
+
+]
+
+
+
+
+    }
+  ]
+}
